@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Antecipação do FGTS | Casa do Valor — Simule e receba proposta no WhatsApp
+    </title>
+    <meta
+      name="description"
+      content="Antecipe até 80% do seu FGTS com repasse direto do saldo. Simule grátis em 30s e receba proposta no WhatsApp. Juros máx. 1,80% a.m. • CNPJ 48.411.650/0001-56."
+    />
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/imask/6.4.3/imask.min.js"></script>
+    <style>
+      .hero-gradient {
+        background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+      }
+      .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+      input:focus {
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+      }
+    </style>
+  </head>
+  <body class="font-sans antialiased text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-4 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <div class="flex items-center">
+          <img
+            src="img/logo.png"
+            alt="Casa do Valor Logo"
+            class="h-30 w-auto"
+          />
+        </div>
+
+        <!-- Menu Desktop -->
+        <nav class="hidden md:flex space-x-8">
+          <a href="#como-funciona" class="text-gray-600 hover:text-blue-600"
+            >Como funciona</a
+          >
+          <a href="#beneficios" class="text-gray-600 hover:text-blue-600"
+            >Benefícios</a
+          >
+          <a href="#faq" class="text-gray-600 hover:text-blue-600">Perguntas</a>
+          <a href="#contato" class="text-gray-600 hover:text-blue-600"
+            >Contato</a
+          >
+        </nav>
+
+        <!-- Botão Mobile -->
+        <button id="menu-btn" class="md:hidden text-gray-600">
+          <i data-feather="menu"></i>
+        </button>
+      </div>
+
+      <!-- Menu Mobile -->
+      <nav
+        id="mobile-menu"
+        class="hidden flex-col space-y-4 px-4 pb-4 bg-white md:hidden"
+      >
+        <a href="#como-funciona" class="block text-gray-600 hover:text-blue-600"
+          >Como funciona</a
+        >
+        <a href="#beneficios" class="block text-gray-600 hover:text-blue-600"
+          >Benefícios</a
+        >
+        <a href="#faq" class="block text-gray-600 hover:text-blue-600"
+          >Perguntas</a
+        >
+        <a href="#contato" class="block text-gray-600 hover:text-blue-600"
+          >Contato</a
+        >
+      </nav>
+    </header>
+
+    <!-- Hero Section with A/B Test Variations -->
+    <section class="hero-gradient text-white py-16 md:py-24">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto text-center">
+          <!-- Variation A (Default) -->
+          <div id="variation-a">
+            <h1 class="text-3xl md:text-5xl font-bold mb-6" data-aos="fade-up">
+              Antecipe seu FGTS — Dinheiro na conta hoje, pagamento direto do
+              seu FGTS.
+            </h1>
+          </div>
+          <!-- Variation B (Hidden) -->
+          <div id="variation-b" class="hidden">
+            <h1 class="text-3xl md:text-5xl font-bold mb-6" data-aos="fade-up">
+              Precisa de dinheiro agora? Antecipe seu FGTS sem boleto e com
+              processo 100% digital.
+            </h1>
+          </div>
+          <!-- Variation C (Hidden) -->
+          <div id="variation-c" class="hidden">
+            <h1 class="text-3xl md:text-5xl font-bold mb-6" data-aos="fade-up">
+              Cheque seu saldo. Simule em 30s. Receba proposta pelo WhatsApp.
+            </h1>
+          </div>
+          <!-- Variation D (Hidden) -->
+          <div id="variation-d" class="hidden">
+            <h1 class="text-3xl md:text-5xl font-bold mb-6" data-aos="fade-up">
+              Antecipação do FGTS com transparência: taxas claras e débito
+              direto no FGTS.
+            </h1>
+          </div>
+          <!-- Variation E (Hidden) -->
+          <div id="variation-e" class="hidden">
+            <h1 class="text-3xl md:text-5xl font-bold mb-6" data-aos="fade-up">
+              Liberamos até 80% do seu FGTS. Simule já e receba proposta no
+              WhatsApp.
+            </h1>
+          </div>
+
+          <p
+            class="text-xl md:text-2xl mb-8"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            Simule grátis → Juros máx. 1,80% a.m. • CET máx. 2,37% a.m. • Valor
+            mínimo R$ 75.
+          </p>
+
+          <div
+            class="flex flex-col sm:flex-row justify-center gap-4 mb-12"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <a
+              href="#simulador"
+              class="bg-white text-blue-600 font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300 shadow-lg text-center"
+            >
+              Simular agora (WhatsApp)
+            </a>
+            <a
+              href="#simulador"
+              class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white hover:text-blue-600 transition duration-300 text-center"
+            >
+              Quero minha proposta
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Micro Form -->
+    <section id="simulador" class="bg-white py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <div
+          class="max-w-2xl mx-auto bg-gray-50 rounded-xl p-8 shadow-md"
+          data-aos="fade-up"
+        >
+          <h2 class="text-2xl font-bold text-center mb-6">
+            Simule seu FGTS em 30 segundos
+          </h2>
+
+          <form id="fgts-form" class="space-y-4">
+            <div>
+              <label
+                for="saldo"
+                class="block text-sm font-medium text-gray-700 mb-1"
+                >Saldo FGTS (R$)</label
+              >
+              <input
+                type="text"
+                id="saldo"
+                name="saldo"
+                placeholder="Ex.: 3.500"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              />
+              <p class="mt-1 text-sm text-gray-500">Mínimo R$ 75</p>
+            </div>
+
+            <div>
+              <label
+                for="nome"
+                class="block text-sm font-medium text-gray-700 mb-1"
+                >Nome completo (opcional)</label
+              >
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              />
+            </div>
+
+            <div>
+              <label
+                for="telefone"
+                class="block text-sm font-medium text-gray-700 mb-1"
+                >Telefone (WhatsApp)</label
+              >
+              <input
+                type="tel"
+                id="telefone"
+                name="telefone"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                required
+              />
+            </div>
+
+            <div>
+              <label
+                for="email"
+                class="block text-sm font-medium text-gray-700 mb-1"
+                >E-mail (opcional)</label
+              >
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              />
+            </div>
+
+            <div class="flex items-start">
+              <div class="flex items-center h-5">
+                <input
+                  id="lgpd"
+                  name="lgpd"
+                  type="checkbox"
+                  class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300 rounded"
+                  required
+                />
+              </div>
+              <div class="ml-3 text-sm">
+                <label for="lgpd" class="font-medium text-gray-700"
+                  >Autorizo o uso dos dados para contato e proposta comercial
+                  (LGPD).
+                  <a href="#" class="text-blue-600 hover:underline"
+                    >Política de Privacidade</a
+                  ></label
+                >
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              id="submit-btn"
+              class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300 flex justify-center items-center"
+            >
+              <span id="btn-text">Receber proposta no WhatsApp</span>
+              <span id="btn-loading" class="hidden ml-2">
+                <svg
+                  class="animate-spin -ml-1 mr-3 h-5 w-5 text-white"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                >
+                  <circle
+                    class="opacity-25"
+                    cx="12"
+                    cy="12"
+                    r="10"
+                    stroke="currentColor"
+                    stroke-width="4"
+                  ></circle>
+                  <path
+                    class="opacity-75"
+                    fill="currentColor"
+                    d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+                  ></path>
+                </svg>
+              </span>
+            </button>
+          </form>
+
+          <p class="mt-4 text-sm text-gray-600 text-center">
+            Envie apenas o saldo — nossa equipe envia uma proposta em até 5 min
+            pelo WhatsApp.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="beneficios" class="bg-gray-50 py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+          Por que antecipar seu FGTS com a Casa do Valor?
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-white p-6 rounded-xl shadow-md feature-card transition duration-300"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="text-blue-600 mb-4">
+              <i data-feather="dollar-sign" class="w-10 h-10"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Sem boleto</h3>
+            <p class="text-gray-600">
+              Pagamento descontado direto do FGTS, sem comprometer sua renda
+              mensal.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-md feature-card transition duration-300"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="text-blue-600 mb-4">
+              <i data-feather="smartphone" class="w-10 h-10"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Rápido e digital</h3>
+            <p class="text-gray-600">
+              Simulação online e proposta pelo WhatsApp, sem sair de casa.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-md feature-card transition duration-300"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="text-blue-600 mb-4">
+              <i data-feather="eye" class="w-10 h-10"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Transparência</h3>
+            <p class="text-gray-600">
+              Juros e CET informados antes da assinatura, sem surpresas.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-md feature-card transition duration-300"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div class="text-blue-600 mb-4">
+              <i data-feather="lock" class="w-10 h-10"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Segurança</h3>
+            <p class="text-gray-600">
+              Dados protegidos por LGPD e site com SSL, sua segurança em
+              primeiro lugar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="como-funciona" class="py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+          Como funciona a antecipação do FGTS
+        </h2>
+
+        <div class="max-w-4xl mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+              <div
+                class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <span class="text-blue-600 font-bold text-xl">1</span>
+              </div>
+              <h3 class="font-bold mb-2">Informe seu saldo</h3>
+              <p class="text-gray-600 text-sm">
+                Simule gratuitamente com o valor disponível no seu FGTS.
+              </p>
+            </div>
+
+            <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+              <div
+                class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <span class="text-blue-600 font-bold text-xl">2</span>
+              </div>
+              <h3 class="font-bold mb-2">Receba proposta</h3>
+              <p class="text-gray-600 text-sm">
+                Nossa equipe envia a proposta completa pelo WhatsApp.
+              </p>
+            </div>
+
+            <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+              <div
+                class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <span class="text-blue-600 font-bold text-xl">3</span>
+              </div>
+              <h3 class="font-bold mb-2">Autorize e assine</h3>
+              <p class="text-gray-600 text-sm">
+                Libere o acesso ao FGTS e assine digitalmente.
+              </p>
+            </div>
+
+            <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+              <div
+                class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+              >
+                <span class="text-blue-600 font-bold text-xl">4</span>
+              </div>
+              <h3 class="font-bold mb-2">Receba o valor</h3>
+              <p class="text-gray-600 text-sm">
+                Dinheiro na sua conta e juros debitados do FGTS.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="bg-gray-50 py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+          Nossos produtos financeiros
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div
+            class="bg-white p-6 rounded-xl shadow-md"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <h3 class="text-xl font-bold mb-4 text-blue-600">
+              Antecipação do FGTS
+            </h3>
+            <ul class="space-y-2">
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Até 80% do saldo</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Juros máx. 1,80% a.m.</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>CET máx. 2,37% a.m.</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Valor mínimo R$ 75</span>
+              </li>
+            </ul>
+            <a
+              href="#simulador"
+              class="mt-6 inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-lg transition duration-300"
+            >
+              Simular agora
+            </a>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-md"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <h3 class="text-xl font-bold mb-4 text-blue-600">
+              Empréstimo consignado
+            </h3>
+            <ul class="space-y-2">
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Para aposentados e pensionistas</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Taxas a partir de 1,29% a.m.</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Pagamento descontado em folha</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Processo 100% digital</span>
+              </li>
+            </ul>
+            <a
+              href="#contato"
+              class="mt-6 inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-lg transition duration-300"
+            >
+              Saber mais
+            </a>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-xl shadow-md"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <h3 class="text-xl font-bold mb-4 text-blue-600">
+              Outras soluções
+            </h3>
+            <ul class="space-y-2">
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Empréstimo pessoal (R$1k–R$50k)</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Financiamento de veículos</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Crédito para MEI/PME</span>
+              </li>
+              <li class="flex items-start">
+                <i
+                  data-feather="check"
+                  class="w-4 h-4 text-green-500 mr-2 mt-1"
+                ></i>
+                <span>Consórcios</span>
+              </li>
+            </ul>
+            <a
+              href="#contato"
+              class="mt-6 inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-lg transition duration-300"
+            >
+              Conhecer
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+          Perguntas frequentes
+        </h2>
+
+        <div class="max-w-3xl mx-auto space-y-4">
+          <div
+            class="border border-gray-200 rounded-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition duration-300 flex justify-between items-center"
+            >
+              <span class="font-medium"
+                >Preciso estar no saque-aniversário?</span
+              >
+              <i
+                data-feather="chevron-down"
+                class="w-5 h-5 text-gray-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-white">
+              <p>
+                Sim, é requisito para antecipação. Verifique no app FGTS →
+                "Saque-aniversário". Caso não esteja habilitado, você pode
+                ativar essa opção diretamente no aplicativo da Caixa.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="border border-gray-200 rounded-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition duration-300 flex justify-between items-center"
+            >
+              <span class="font-medium"
+                >Qual o valor mínimo para antecipação?</span
+              >
+              <i
+                data-feather="chevron-down"
+                class="w-5 h-5 text-gray-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-white">
+              <p>
+                R$ 75 (valor de referência, confirmar na proposta). Valores
+                menores que esse podem não ser economicamente viáveis devido aos
+                custos operacionais.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="border border-gray-200 rounded-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition duration-300 flex justify-between items-center"
+            >
+              <span class="font-medium"
+                >Como faço a assinatura do contrato?</span
+              >
+              <i
+                data-feather="chevron-down"
+                class="w-5 h-5 text-gray-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-white">
+              <p>
+                Assinatura eletrônica via plataforma segura (será enviada no
+                WhatsApp). Todo o processo é digital e pode ser feito pelo
+                celular, sem necessidade de documentos físicos.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="border border-gray-200 rounded-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="250"
+          >
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition duration-300 flex justify-between items-center"
+            >
+              <span class="font-medium"
+                >Quem libera o crédito da antecipação?</span
+              >
+              <i
+                data-feather="chevron-down"
+                class="w-5 h-5 text-gray-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-white">
+              <p>
+                Instituições parceiras (ex.: FACTA, banco parceiro). A Casa do
+                Valor intermedia o processo, garantindo as melhores condições do
+                mercado.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="border border-gray-200 rounded-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition duration-300 flex justify-between items-center"
+            >
+              <span class="font-medium"
+                >Posso quitar a antecipação antes do prazo?</span
+              >
+              <i
+                data-feather="chevron-down"
+                class="w-5 h-5 text-gray-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-white">
+              <p>
+                Sim — em geral é permitida a quitação antecipada. Consulte as
+                condições específicas na sua proposta, pois podem haver
+                diferenças entre os parceiros.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="border border-gray-200 rounded-lg overflow-hidden"
+            data-aos="fade-up"
+            data-aos-delay="350"
+          >
+            <button
+              class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition duration-300 flex justify-between items-center"
+            >
+              <span class="font-medium"
+                >Quanto tempo leva para receber o dinheiro?</span
+              >
+              <i
+                data-feather="chevron-down"
+                class="w-5 h-5 text-gray-500 transition-transform duration-300"
+              ></i>
+            </button>
+            <div class="faq-answer hidden p-4 bg-white">
+              <p>
+                Após a assinatura do contrato, o valor é liberado em até 2 dias
+                úteis na maioria dos casos. O prazo pode variar conforme a
+                instituição financeira parceira.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="bg-blue-600 text-white py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+          O que nossos clientes dizem
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white bg-opacity-10 p-6 rounded-xl"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="flex items-center mb-4">
+              <img
+                src="http://static.photos/people/100x100/1"
+                alt="Cliente 1"
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <h4 class="font-bold">Ana Paula S.</h4>
+                <div class="flex text-yellow-300">
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+            </div>
+            <p>
+              "Recebi a proposta em menos de 5 minutos pelo WhatsApp e o
+              dinheiro caiu na conta no mesmo dia. Processo muito simples e
+              transparente!"
+            </p>
+          </div>
+
+          <div
+            class="bg-white bg-opacity-10 p-6 rounded-xl"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="flex items-center mb-4">
+              <img
+                src="http://static.photos/people/100x100/2"
+                alt="Cliente 2"
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <h4 class="font-bold">Carlos R.</h4>
+                <div class="flex text-yellow-300">
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+            </div>
+            <p>
+              "Não conhecia essa modalidade de antecipação. Foi a solução
+              perfeita para pagar minhas contas sem comprometer meu salário.
+              Recomendo!"
+            </p>
+          </div>
+
+          <div
+            class="bg-white bg-opacity-10 p-6 rounded-xl"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="flex items-center mb-4">
+              <img
+                src="http://static.photos/people/100x100/3"
+                alt="Cliente 3"
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <h4 class="font-bold">Mariana L.</h4>
+                <div class="flex text-yellow-300">
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                  <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                </div>
+              </div>
+            </div>
+            <p>
+              "Atendimento excelente! Tirei todas minhas dúvidas pelo WhatsApp e
+              consegui antecipar parte do meu FGTS para reformar minha casa.
+              Ótima experiência."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+          Nossos parceiros
+        </h2>
+
+        <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+          <img
+            src="http://static.photos/technology/200x100/1"
+            alt="Facta"
+            class="h-12 opacity-70 hover:opacity-100 transition duration-300"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          />
+          <img
+            src="http://static.photos/technology/200x100/2"
+            alt="Banco Paraná"
+            class="h-12 opacity-70 hover:opacity-100 transition duration-300"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          />
+          <img
+            src="http://static.photos/technology/200x100/3"
+            alt="Banco V8"
+            class="h-12 opacity-70 hover:opacity-100 transition duration-300"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          />
+          <img
+            src="http://static.photos/technology/200x100/4"
+            alt="QI Tech"
+            class="h-12 opacity-70 hover:opacity-100 transition duration-300"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          />
+        </div>
+
+        <p
+          class="text-center text-gray-500 mt-8"
+          data-aos="fade-up"
+          data-aos-delay="500"
+        >
+          Parceiros responsáveis pela análise e liberação do crédito.
+        </p>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-blue-600 text-white py-12 md:py-16">
+      <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">
+          Pronto para antecipar seu FGTS?
+        </h2>
+        <p
+          class="text-xl mb-8 max-w-2xl mx-auto"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          Simule agora e receba sua proposta personalizada em minutos.
+        </p>
+        <a
+          href="#simulador"
+          class="inline-block bg-white text-blue-600 font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition duration-300 shadow-lg"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          Simular gratuitamente
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contato" class="py-12 md:py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div data-aos="fade-up">
+            <h2 class="text-2xl font-bold mb-4">Fale conosco</h2>
+            <p class="text-gray-600 mb-6">
+              Tem dúvidas ou precisa de ajuda? Nossa equipe está pronta para te
+              atender.
+            </p>
+
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div class="text-blue-600 mr-4">
+                  <i data-feather="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium">E-mail</h4>
+                  <p class="text-gray-600">contato@casadovalor.com.br</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="text-blue-600 mr-4">
+                  <i data-feather="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium">Telefone</h4>
+                  <p class="text-gray-600">(11) 1234-5678</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="text-blue-600 mr-4">
+                  <i data-feather="message-square" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium">WhatsApp</h4>
+                  <p class="text-gray-600">(11) 98765-4321</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="text-blue-600 mr-4">
+                  <i data-feather="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-medium">Endereço</h4>
+                  <p class="text-gray-600">Av. Paulista, 1000 - São Paulo/SP</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div data-aos="fade-up" data-aos-delay="100">
+            <h2 class="text-2xl font-bold mb-4">Horário de atendimento</h2>
+            <p class="text-gray-600 mb-6">
+              Estamos disponíveis para te atender nos seguintes horários:
+            </p>
+
+            <div class="bg-white p-6 rounded-lg shadow-sm">
+              <div class="space-y-4">
+                <div class="flex justify-between">
+                  <span class="font-medium">Segunda a sexta</span>
+                  <span class="text-gray-600">9h às 18h</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-medium">Sábado</span>
+                  <span class="text-gray-600">9h às 13h</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-medium">Domingo</span>
+                  <span class="text-gray-600">Fechado</span>
+                </div>
+              </div>
+
+              <div class="mt-8">
+                <h3 class="font-medium mb-2">
+                  Atendimento via WhatsApp oficial
+                </h3>
+                <div class="flex items-center">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                    alt="WhatsApp"
+                    class="h-8 w-8 mr-2"
+                  />
+                  <span class="text-gray-600">(11) 98765-4321</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-6 md:mb-0">
+            <div class="flex items-center">
+              <img
+                src="img/logo-footer.png"
+                alt="Casa do Valor Logo"
+                class="h-30 w-auto"
+              />
+            </div>
+            <p class="mt-2 text-sm text-gray-400">
+              MB INTERMEDIAÇÕES DE NEGÓCIOS LTDA
+            </p>
+            <p class="text-sm text-gray-400">CNPJ 48.411.650/0001-56</p>
+          </div>
+
+          <div class="flex flex-col items-center md:items-end">
+            <div class="flex space-x-4 mb-4">
+              <a href="#" class="text-gray-400 hover:text-white transition">
+                <i data-feather="facebook" class="w-5 h-5"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white transition">
+                <i data-feather="instagram" class="w-5 h-5"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white transition">
+                <i data-feather="linkedin" class="w-5 h-5"></i>
+              </a>
+            </div>
+
+            <div class="text-sm text-gray-400 text-center md:text-right">
+              <p>© 2023 Casa do Valor. Todos os direitos reservados.</p>
+              <p class="mt-1">
+                Condições finais dependem de análise das instituições parceiras.
+                Consulte o contrato e o CET antes de assinar.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 mt-8 pt-8 text-sm text-gray-400">
+          <div class="flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-4 md:mb-0">
+              <a href="#" class="hover:text-white transition mr-4"
+                >Política de Privacidade</a
+              >
+              <a href="#" class="hover:text-white transition mr-4"
+                >Termos de Uso</a
+              >
+              <a href="#" class="hover:text-white transition">LGPD</a>
+            </div>
+
+            <div class="flex items-center">
+              <span class="mr-2">Site seguro</span>
+              <i data-feather="lock" class="w-4 h-4 text-green-400"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // ========================
+        // Initialize AOS
+        // ========================
+        AOS.init({
+          duration: 800,
+          easing: "ease-in-out",
+          once: true,
+        });
+
+        // ========================
+        // Initialize Feather Icons
+        // ========================
+        feather.replace();
+
+        // ========================
+        // Phone Mask
+        // ========================
+        const phoneMask = IMask(document.getElementById("telefone"), {
+          mask: "(00) 00000-0000",
+        });
+
+        // ========================
+        // Form Submission
+        // ========================
+        const form = document.getElementById("fgts-form");
+        const submitBtn = document.getElementById("submit-btn");
+        const btnText = document.getElementById("btn-text");
+        const btnLoading = document.getElementById("btn-loading");
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Validate saldo
+          const saldo = document.getElementById("saldo").value;
+          if (
+            !saldo ||
+            isNaN(saldo.replace(/[^\d]/g, "")) ||
+            parseFloat(saldo.replace(/[^\d]/g, "")) < 75
+          ) {
+            alert("Informe um saldo válido (mínimo R$ 75)");
+            return;
+          }
+
+          // Validate phone
+          if (!phoneMask.unmaskedValue || phoneMask.unmaskedValue.length < 11) {
+            alert("Informe um número de WhatsApp válido");
+            return;
+          }
+
+          // Validate LGPD
+          if (!document.getElementById("lgpd").checked) {
+            alert("Você precisa autorizar o uso dos dados conforme LGPD");
+            return;
+          }
+
+          // Show loading
+          btnText.textContent = "Enviando...";
+          btnLoading.classList.remove("hidden");
+          submitBtn.disabled = true;
+
+          // Simulate form submission
+          setTimeout(function () {
+            // Get form data
+            const nome =
+              document.getElementById("nome").value || "Não informado";
+            const telefone = phoneMask.unmaskedValue;
+            const email =
+              document.getElementById("email").value || "Não informado";
+
+            // Create WhatsApp message
+            const message =
+              `Olá, gostaria de simular a antecipação do meu FGTS.\n\n` +
+              `*Saldo FGTS:* R$ ${saldo}\n` +
+              `*Nome:* ${nome}\n` +
+              `*Telefone:* ${telefone}\n` +
+              `*E-mail:* ${email}`;
+
+            // Encode for URL
+            const encodedMessage = encodeURIComponent(message);
+
+            // Redirect to WhatsApp
+            window.location.href = `https://wa.me/5511987654321?text=${encodedMessage}`;
+
+            // Reset form (in case user returns)
+            btnText.textContent = "Receber proposta no WhatsApp";
+            btnLoading.classList.add("hidden");
+            submitBtn.disabled = false;
+          }, 1500);
+        });
+
+        // ========================
+        // FAQ Accordion
+        // ========================
+        const faqQuestions = document.querySelectorAll(".faq-question");
+        faqQuestions.forEach((question) => {
+          question.addEventListener("click", () => {
+            const answer = question.nextElementSibling;
+            const icon = question.querySelector("i");
+
+            if (answer.classList.contains("hidden")) {
+              answer.classList.remove("hidden");
+              icon.style.transform = "rotate(180deg)";
+            } else {
+              answer.classList.add("hidden");
+              icon.style.transform = "rotate(0deg)";
+            }
+          });
+        });
+
+        // ========================
+        // A/B Test for Headlines
+        // ========================
+        const variations = ["a", "b", "c", "d", "e"];
+        const randomVariation =
+          variations[Math.floor(Math.random() * variations.length)];
+
+        // Hide all variations
+        variations.forEach((v) => {
+          document.getElementById(`variation-${v}`).classList.add("hidden");
+        });
+
+        // Show random variation
+        document
+          .getElementById(`variation-${randomVariation}`)
+          .classList.remove("hidden");
+
+        // ========================
+        // Mobile Menu Toggle
+        // ========================
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        let isOpen = false;
+
+        function toggleMenu(forceClose = false) {
+          isOpen = forceClose ? false : !isOpen;
+          mobileMenu.classList.toggle("hidden", !isOpen);
+          menuBtn.innerHTML = `<i data-feather="${isOpen ? "x" : "menu"}"></i>`;
+          feather.replace();
+        }
+
+        // Toggle ao clicar no botão
+        menuBtn.addEventListener("click", () => toggleMenu());
+
+        // Fecha ao clicar em qualquer link do menu
+        document.querySelectorAll("#mobile-menu a").forEach((link) => {
+          link.addEventListener("click", () => toggleMenu(true));
+        });
+      });
+    </script>
+  </body>
+</html>
